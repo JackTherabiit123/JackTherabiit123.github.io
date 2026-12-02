@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mixer</title>
+    <link rel="stylesheet" href="mixer.css">
+</head>
+
+<body>
+    <div id="guitar">
+        <h2>Guitar</h2>
+        <button id="playGuitar" class="sound">Play</button>
+        <button id="pauseGuitar" class="stop">Pause</button>
+        <input type="range" id="volSliderGuitar" min="0" max="1" step="0.01" value="0.5">
+        <button id="volUpGuitar">▲</button>
+        <button id="volDownGuitar">▼</button>
+    </div>
+    <div id="drum">
+        <h2>Drum</h2>
+        <button id="playDrum" class="sound">Play</button>
+        <button id="pauseDrum" class="stop">Pause</button>
+        <input type="range" id="volSliderDrum" min="0" max="1" step="0.01" value="0.5">
+        <button id="volUpDrum">▲</button>
+        <button id="volDownDrum">▼</button>
+    </div>
+    <div id="bass">
+        <h2>Bass</h2>
+        <button id="playBass" class="sound">Play</button>
+        <button id="pauseBass" class="stop">Pause</button>
+        <input type="range" id="volSliderBass" min="0" max="1" step="0.01" value="0.5">
+        <button id="volUpBass">▲</button>
+        <button id="volDownBass">▼</button>
+    </div>
+    <div id="piano">
+        <h2>Piano</h2>
+        <button id="playPiano" class="sound">Play</button>
+        <button id="pausePiano" class="stop">Pause</button>
+        <input type="range" id="volSliderPiano" min="0" max="1" step="0.01" value="0.5">
+        <button id="volUpPiano">▲</button>
+        <button id="volDownPiano">▼</button>
+    </div>
+    <div id="saxophone">
+        <h2>Saxophone</h2>
+        <button id="playSaxophone" class="sound">Play</button>
+        <button id="pauseSaxophone" class="stop">Pause</button>
+        <input type="range" id="volSliderSaxophone" min="0" max="1" step="0.01" value="0.5">
+        <button id="volUpSaxophone">▲</button>
+        <button id="volDownSaxophone">▼</button>
+    </div>
+    <div id="master">
+        <h2>Master</h2>
+        <button id="playAll" class="sound">Play All</button>
+        <button id="muteAll" class="stop">Mute All</button>
+    </div>
+
+    <script src="mixer.js"></script>
+    <script src="mixer-api.js"></script>
+</body>
+
+</html>
